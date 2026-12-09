@@ -10,7 +10,7 @@ import Stackoverflow from "@/icons/Stackoverflow.astro"
 import type { SocialIcon } from "@/types"
 
 const { lang } = Astro.props as { lang: Lang }
-const { name, label, image, location, profiles, phone, email, url } =
+const { name, label, image, location, profiles, phone, email } =
   getCV(lang).basics
 const { city, region } = location
 const t = useTranslations(lang)
@@ -34,7 +34,6 @@ const withoutProtocol = (link: string) => link.replace(/^https?:\/\//, "")
 const printInfo = [
   email && { href: `mailto:${email}`, text: email },
   phone && { href: `tel:${phone}`, text: phone },
-  url && { href: url, text: withoutProtocol(url) },
   linkedUrl && { href: linkedUrl, text: withoutProtocol(linkedUrl) },
   githubUrl && { href: githubUrl, text: withoutProtocol(githubUrl) }
 ].filter(Boolean) as { href: string; text: string }[]
