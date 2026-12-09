@@ -15,8 +15,12 @@ export const DEFAULT_LANG: Lang = "es"
 
 export const getCV = (lang: Lang) => LANGUAGES[lang].cv
 
+// Antepone la subcarpeta donde se publica la web (`base` en astro.config)
+export const withBase = (path: string) =>
+  import.meta.env.BASE_URL.replace(/\/$/, "") + path
+
 export const getLangPath = (lang: Lang) =>
-  lang === DEFAULT_LANG ? "/" : `/${lang}/`
+  withBase(lang === DEFAULT_LANG ? "/" : `/${lang}/`)
 
 export const useTranslations = (lang: Lang) => {
   return (

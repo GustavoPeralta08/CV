@@ -1,5 +1,5 @@
 ---
-import { getCV, useTranslations, type Lang } from "@/i18n"
+import { getCV, useTranslations, withBase, type Lang } from "@/i18n"
 import Mail from "@/icons/Mail.astro"
 import WhatsApp from "@/icons/WhatsApp.astro"
 import X from "@/icons/X.astro"
@@ -110,7 +110,7 @@ const printInfo = [
     </ul>
   </div>
 
-  <img src={image} alt={name} width="128" height="128" />
+  <img src={withBase(image)} alt={name} width="128" height="128" />
 </header>
 
 <style>
