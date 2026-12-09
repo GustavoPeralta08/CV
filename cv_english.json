@@ -34,7 +34,7 @@
       "url": "",
       "startDate": "2022-11-01",
       "endDate": null,
-      "summary": "Full Stack development of a SaaS platform with Angular, TypeScript, .NET Core, C# and SQL Server, delivering complete features from the database to the user interface. I took part in moving the product to version 2.0 with Angular 16 and, together with the frontend team, built an in-house library of reusable components and their APIs from scratch. I led the introduction of automated testing in the library (Jasmine and Karma, later migrated to Vitest). I work with RxJS and Signals, REST APIs with Entity Framework and AutoMapper, Git, Azure DevOps and Docker, and work with the Product team on requirements analysis and PBI definition.",
+      "summary": "Full Stack development of a SaaS platform for the renewable energy sector with Angular, TypeScript, .NET Core, C# and SQL Server, delivering complete features from the database to the user interface. I took part in moving the product to version 2.0 with Angular 16 and, together with the frontend team, built an in-house library of reusable components and their APIs from scratch. I led the introduction of automated testing in the library (Jasmine and Karma, later migrated to Vitest). I work with RxJS and Signals, REST APIs with Entity Framework and AutoMapper, Git, Azure DevOps and Docker, and work with the Product team on requirements analysis and PBI definition.",
       "highlights": [
         "In-house Angular component library",
         "Test suite migration from Jasmine/Karma to Vitest",
@@ -70,7 +70,7 @@
       "url": "",
       "startDate": "2018-10-01",
       "endDate": "2021-05-01",
-      "summary": "Developed and maintained REST APIs with .NET Core and Web API, and web applications with Angular and ASP.NET Web Forms. Migrated code from .NET Framework to .NET Core. Built web services and managed SQL Server and MySQL databases, using C#, HTML, JavaScript, CSS and jQuery.",
+      "summary": "Consultant for Coca-Cola Andina. Developed and maintained REST APIs with .NET Core and Web API, and web applications with Angular and ASP.NET Web Forms. Migrated code from .NET Framework to .NET Core. Built web services and managed SQL Server and MySQL databases, using C#, HTML, JavaScript, CSS and jQuery.",
       "highlights": [
         ".NET Framework to .NET Core migration"
       ]

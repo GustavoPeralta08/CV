@@ -34,7 +34,7 @@
       "url": "",
       "startDate": "2022-11-01",
       "endDate": null,
-      "summary": "Desarrollo Full Stack de una plataforma SaaS con Angular, TypeScript, .NET Core, C# y SQL Server, implementando funcionalidades completas desde la base de datos hasta la interfaz. Participé en la evolución del producto a su versión 2.0 con Angular 16 y desarrollé desde cero, junto al equipo frontend, una librería propia de componentes reutilizables y sus APIs. Fui el principal responsable de incorporar testing automatizado en la librería (Jasmine y Karma, migrado después a Vitest). Trabajo con RxJS y Signals, APIs REST con Entity Framework y AutoMapper, Git, Azure DevOps y Docker, y participo con Producto en el análisis de requisitos y la definición de PBIs.",
+      "summary": "Desarrollo Full Stack de una plataforma SaaS para el sector de las energías renovables con Angular, TypeScript, .NET Core, C# y SQL Server, implementando funcionalidades completas desde la base de datos hasta la interfaz. Participé en la evolución del producto a su versión 2.0 con Angular 16 y desarrollé desde cero, junto al equipo frontend, una librería propia de componentes reutilizables y sus APIs. Fui el principal responsable de incorporar testing automatizado en la librería (Jasmine y Karma, migrado después a Vitest). Trabajo con RxJS y Signals, APIs REST con Entity Framework y AutoMapper, Git, Azure DevOps y Docker, y participo con Producto en el análisis de requisitos y la definición de PBIs.",
       "highlights": [
         "Librería de componentes Angular propia",
         "Migración de tests de Jasmine/Karma a Vitest",
@@ -70,7 +70,7 @@
       "url": "",
       "startDate": "2018-10-01",
       "endDate": "2021-05-01",
-      "summary": "Desarrollo y mantenimiento de APIs REST con .NET Core y Web API, y de aplicaciones web con Angular y ASP.NET Web Forms. Migración de código de .NET Framework a .NET Core. Desarrollo de servicios web y gestión de bases de datos SQL Server y MySQL, usando C#, HTML, JavaScript, CSS y jQuery.",
+      "summary": "Consultor de Coca-Cola Andina. Desarrollo y mantenimiento de APIs REST con .NET Core y Web API, y de aplicaciones web con Angular y ASP.NET Web Forms. Migración de código de .NET Framework a .NET Core. Desarrollo de servicios web y gestión de bases de datos SQL Server y MySQL, usando C#, HTML, JavaScript, CSS y jQuery.",
       "highlights": [
         "Migración de .NET Framework a .NET Core"
       ]
