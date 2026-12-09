@@ -1,0 +1,160 @@
+{
+  "basics": {
+    "name": "Gustavo Peralta Puga",
+    "label": "Senior Full Stack Developer · Angular & .NET Core",
+    "image": "/me.jpg",
+    "email": "gustavo.peraltapuga@gmail.com",
+    "phone": "+34 624 26 69 50",
+    "url": "https://gustavoperalta08.github.io",
+    "summary": "Full Stack Developer with more than 10 years of experience building web applications with Angular, TypeScript, .NET Core, C# and SQL Server. I work end to end: from the database and business logic to REST APIs and the user interface. I have taken part in modernizing SaaS platforms, building reusable component libraries and introducing automated testing. Proactive, autonomous and focused on solving problems, with experience in agile teams in Argentina and Spain. Based in Madrid.",
+    "location": {
+      "address": "",
+      "postalCode": "",
+      "city": "Madrid",
+      "countryCode": "ES",
+      "region": "Spain"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "gustavo-peralta-puga",
+        "url": "https://www.linkedin.com/in/gustavo-peralta-puga/"
+      },
+      {
+        "network": "GitHub",
+        "username": "GustavoPeralta08",
+        "url": "https://github.com/GustavoPeralta08"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "QBI Solutions",
+      "position": "Full Stack Developer",
+      "url": "",
+      "startDate": "2022-11-01",
+      "endDate": null,
+      "summary": "Full Stack development of a SaaS platform with Angular, TypeScript, .NET Core, C# and SQL Server, delivering complete features from the database to the user interface. I took part in moving the product to version 2.0 with Angular 16 and, together with the frontend team, built an in-house library of reusable components and their APIs from scratch. I led the introduction of automated testing in the library (Jasmine and Karma, later migrated to Vitest). I work with RxJS and Signals, REST APIs with Entity Framework and AutoMapper, Git, Azure DevOps and Docker, and work with the Product team on requirements analysis and PBI definition.",
+      "highlights": [
+        "In-house Angular component library",
+        "Test suite migration from Jasmine/Karma to Vitest",
+        "Product version 2.0 with Angular 16"
+      ]
+    },
+    {
+      "name": "Bizit Global",
+      "position": "Angular & .NET Core Developer (Freelance)",
+      "url": "",
+      "startDate": "2021-09-01",
+      "endDate": "2023-01-01",
+      "summary": "Maintained and improved an Angular project and developed new features in .NET Core REST APIs. Took part in migrating a monolithic architecture to microservices. Unit testing, issue and bug fixing, and support for other teams.",
+      "highlights": [
+        "Monolith to microservices migration"
+      ]
+    },
+    {
+      "name": "Globant",
+      "position": "Software Engineer - .NET Developer",
+      "url": "",
+      "startDate": "2021-05-01",
+      "endDate": "2021-09-01",
+      "summary": "Developed REST APIs with .NET Core 5 and C# in a microservices architecture with Docker, along with Angular development. Deployed to Azure and built CI/CD pipelines in Azure DevOps, working with SQL Server and Azure SQL. Code maintenance and unit testing.",
+      "highlights": [
+        "CI/CD pipelines in Azure DevOps",
+        "Microservices architecture"
+      ]
+    },
+    {
+      "name": "Bizit Global",
+      "position": ".NET C# & Angular Developer",
+      "url": "",
+      "startDate": "2018-10-01",
+      "endDate": "2021-05-01",
+      "summary": "Developed and maintained REST APIs with .NET Core and Web API, and web applications with Angular and ASP.NET Web Forms. Migrated code from .NET Framework to .NET Core. Built web services and managed SQL Server and MySQL databases, using C#, HTML, JavaScript, CSS and jQuery.",
+      "highlights": [
+        ".NET Framework to .NET Core migration"
+      ]
+    },
+    {
+      "name": "Indra",
+      "position": ".NET Developer",
+      "url": "",
+      "startDate": "2016-11-01",
+      "endDate": "2018-10-01",
+      "summary": "Developed new features for .NET applications, fixed issues, maintained the codebase and improved the project and its database.",
+      "highlights": []
+    }
+  ],
+  "volunteer": [],
+  "education": [
+    {
+      "institution": "Escuela Superior de Comercio Manuel Belgrano",
+      "url": "",
+      "area": "Associate Degree in Information Systems Analysis · Coursework completed, thesis pending",
+      "studyType": "University degree",
+      "startDate": "2018-01-01",
+      "endDate": "2021-12-01",
+      "score": "",
+      "courses": []
+    },
+    {
+      "institution": "Universidad Tecnológica Nacional",
+      "url": "",
+      "area": "Information Systems Engineering · Studied up to 3rd year",
+      "studyType": "Engineering",
+      "startDate": "2014-01-01",
+      "endDate": "2016-12-01",
+      "score": "",
+      "courses": []
+    }
+  ],
+  "awards": [],
+  "certificates": [
+    {
+      "name": "ASP.NET Core 5.0 MVC",
+      "date": "",
+      "issuer": "",
+      "url": ""
+    },
+    {
+      "name": "Scrum Foundation Professional Certificate (SFPC)",
+      "date": "",
+      "issuer": "CertiProf",
+      "url": ""
+    },
+    {
+      "name": "Microservices with ASP.NET Core, Docker and RabbitMQ",
+      "date": "",
+      "issuer": "",
+      "url": ""
+    }
+  ],
+  "publications": [],
+  "skills": [
+    { "name": "Angular", "level": "Advanced", "keywords": ["Frontend", "RxJS", "Signals"] },
+    { "name": "TypeScript", "level": "Advanced", "keywords": ["Frontend"] },
+    { "name": "C#", "level": "Advanced", "keywords": ["Backend"] },
+    { "name": ".NET Core", "level": "Advanced", "keywords": ["Backend", "ASP.NET Core", "Web API"] },
+    { "name": "Entity Framework", "level": "Advanced", "keywords": ["Backend", "ORM"] },
+    { "name": "SQL Server", "level": "Advanced", "keywords": ["Databases"] },
+    { "name": "MySQL", "level": "Intermediate", "keywords": ["Databases"] },
+    { "name": "RxJS", "level": "Advanced", "keywords": ["Frontend", "Reactive programming"] },
+    { "name": "JavaScript", "level": "Advanced", "keywords": ["Frontend"] },
+    { "name": "HTML", "level": "Advanced", "keywords": ["Frontend"] },
+    { "name": "CSS", "level": "Advanced", "keywords": ["Frontend"] },
+    { "name": "Vitest", "level": "Advanced", "keywords": ["Testing"] },
+    { "name": "Jasmine & Karma", "level": "Advanced", "keywords": ["Testing"] },
+    { "name": "Azure DevOps", "level": "Advanced", "keywords": ["CI/CD"] },
+    { "name": "Azure", "level": "Intermediate", "keywords": ["Cloud"] },
+    { "name": "Docker", "level": "Intermediate", "keywords": ["DevOps", "Microservices"] },
+    { "name": "Git", "level": "Advanced", "keywords": ["Version control"] },
+    { "name": "Scrum", "level": "Advanced", "keywords": ["Agile", "Jira"] }
+  ],
+  "languages": [
+    { "language": "Spanish", "fluency": "Native" },
+    { "language": "English", "fluency": "Basic (technical reading)" }
+  ],
+  "interests": [],
+  "references": [],
+  "projects": []
+}
